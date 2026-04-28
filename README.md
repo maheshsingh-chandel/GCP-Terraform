@@ -18,3 +18,11 @@ Enable required APIs first if your organization does not allow Terraform to enab
 - Dataflow
 - BigQuery
 - Cloud DNS
+
+## Production Engineering Add-ons
+
+- GitHub Actions Terraform CI in `.github/workflows/terraform-ci.yml`.
+- TFLint, Checkov, and OPA/Rego guardrail examples.
+- Architecture diagrams, security notes, cost notes, observability guidance, and runbooks in `docs/`.
+- Per-stack `terraform.tfvars.example` files.
+- PowerShell task runner at `scripts/tf.ps1`.

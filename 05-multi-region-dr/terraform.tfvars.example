@@ -1,0 +1,7 @@
+project_id       = "replace-with-gcp-project-id"
+primary_region   = "us-central1"
+secondary_region = "us-east1"
+project_name     = "multi-region-dr"
+environment      = "dev"
+dns_zone_name    = ""
+dns_name         = ""

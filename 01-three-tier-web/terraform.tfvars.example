@@ -1,0 +1,6 @@
+project_id    = "replace-with-gcp-project-id"
+region        = "us-central1"
+zones         = ["us-central1-a", "us-central1-b"]
+project_name  = "three-tier-web"
+environment   = "dev"
+database_user = "appuser"

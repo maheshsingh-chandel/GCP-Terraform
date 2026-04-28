@@ -1,0 +1,5 @@
+project_id             = "replace-with-gcp-project-id"
+region                 = "us-central1"
+project_name           = "data-lake-analytics"
+environment            = "dev"
+dataflow_template_path = "gs://dataflow-templates/latest/Cloud_PubSub_to_GCS_Text"
